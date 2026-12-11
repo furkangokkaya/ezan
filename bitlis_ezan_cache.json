@@ -1,61 +1,13 @@
 {
   "ok": true,
-  "date": "2026-12-11",
-  "date_label": "11.12.2026",
+  "date": "2026-12-12",
+  "date_label": "12.12.2026",
   "source": "namazvakitleri.diyanet.gov.tr",
   "total": 7,
   "places": [
     {
       "name": "BİTLİS MERKEZ",
       "diyanet_id": 9311,
-      "times": {
-        "İmsak": "05:43",
-        "Güneş": "07:11",
-        "Öğle": "12:10",
-        "İkindi": "14:37",
-        "Akşam": "16:58",
-        "Yatsı": "18:20"
-      }
-    },
-    {
-      "name": "TATVAN",
-      "diyanet_id": 9314,
-      "times": {
-        "İmsak": "05:43",
-        "Güneş": "07:11",
-        "Öğle": "12:09",
-        "İkindi": "14:36",
-        "Akşam": "16:57",
-        "Yatsı": "18:20"
-      }
-    },
-    {
-      "name": "ADİLCEVAZ",
-      "diyanet_id": 9309,
-      "times": {
-        "İmsak": "05:41",
-        "Güneş": "07:10",
-        "Öğle": "12:07",
-        "İkindi": "14:33",
-        "Akşam": "16:54",
-        "Yatsı": "18:17"
-      }
-    },
-    {
-      "name": "AHLAT",
-      "diyanet_id": 9310,
-      "times": {
-        "İmsak": "05:42",
-        "Güneş": "07:11",
-        "Öğle": "12:08",
-        "İkindi": "14:35",
-        "Akşam": "16:55",
-        "Yatsı": "18:18"
-      }
-    },
-    {
-      "name": "GÜROYMAK",
-      "diyanet_id": 17887,
       "times": {
         "İmsak": "05:44",
         "Güneş": "07:12",
@@ -66,24 +18,72 @@
       }
     },
     {
+      "name": "TATVAN",
+      "diyanet_id": 9314,
+      "times": {
+        "İmsak": "05:44",
+        "Güneş": "07:12",
+        "Öğle": "12:09",
+        "İkindi": "14:36",
+        "Akşam": "16:57",
+        "Yatsı": "18:20"
+      }
+    },
+    {
+      "name": "ADİLCEVAZ",
+      "diyanet_id": 9309,
+      "times": {
+        "İmsak": "05:42",
+        "Güneş": "07:11",
+        "Öğle": "12:08",
+        "İkindi": "14:34",
+        "Akşam": "16:54",
+        "Yatsı": "18:18"
+      }
+    },
+    {
+      "name": "AHLAT",
+      "diyanet_id": 9310,
+      "times": {
+        "İmsak": "05:43",
+        "Güneş": "07:12",
+        "Öğle": "12:09",
+        "İkindi": "14:35",
+        "Akşam": "16:56",
+        "Yatsı": "18:19"
+      }
+    },
+    {
+      "name": "GÜROYMAK",
+      "diyanet_id": 17887,
+      "times": {
+        "İmsak": "05:45",
+        "Güneş": "07:13",
+        "Öğle": "12:10",
+        "İkindi": "14:37",
+        "Akşam": "16:58",
+        "Yatsı": "18:21"
+      }
+    },
+    {
       "name": "HİZAN",
       "diyanet_id": 9312,
       "times": {
-        "İmsak": "05:42",
+        "İmsak": "05:43",
         "Güneş": "07:10",
-        "Öğle": "12:08",
+        "Öğle": "12:09",
         "İkindi": "14:36",
         "Akşam": "16:57",
-        "Yatsı": "18:19"
+        "Yatsı": "18:20"
       }
     },
     {
       "name": "MUTKİ",
       "diyanet_id": 9313,
       "times": {
-        "İmsak": "05:44",
-        "Güneş": "07:12",
-        "Öğle": "12:10",
+        "İmsak": "05:45",
+        "Güneş": "07:13",
+        "Öğle": "12:11",
         "İkindi": "14:38",
         "Akşam": "16:59",
         "Yatsı": "18:21"
